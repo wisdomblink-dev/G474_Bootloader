@@ -1,6 +1,10 @@
-../Core/Src/main.c:65:13:Bootloader_IsAppValid	7
-../Core/Src/main.c:100:13:Bootloader_JumpToApp	1
-../Core/Src/main.c:151:13:Bootloader_Log	1
-../Core/Src/main.c:164:5:main	2
-../Core/Src/main.c:227:6:SystemClock_Config	3
-../Core/Src/main.c:277:6:Error_Handler	1
+../Drivers/CMSIS/Include/core_cm4.h:1933:34:__NVIC_SystemReset	1
+../Core/Inc/boot_request.h:16:20:BootRequest_Init	8
+../Core/Inc/boot_request.h:77:20:BootRequest_Consume	5
+../Core/Src/main.c:68:13:Bootloader_IsAppValid	7
+../Core/Src/main.c:103:13:Bootloader_JumpToApp	1
+../Core/Src/main.c:154:13:Bootloader_Log	1
+../Core/Src/main.c:162:13:BootFlash_Test	4
+../Core/Src/main.c:198:5:main	7
+../Core/Src/main.c:290:6:SystemClock_Config	3
+../Core/Src/main.c:340:6:Error_Handler	1

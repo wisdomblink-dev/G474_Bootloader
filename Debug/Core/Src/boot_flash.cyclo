@@ -1,0 +1,4 @@
+../Core/Src/boot_flash.c:13:10:BootFlash_GetPageSize	2
+../Core/Src/boot_flash.c:23:13:BootFlash_IsNormalMapping	1
+../Core/Src/boot_flash.c:30:19:BootFlash_ErasePage	8
+../Core/Src/boot_flash.c:74:19:BootFlash_Program64	8
